@@ -1,0 +1,20 @@
+﻿@model Lektion2ovning3_ReceptsidaMVC.Models.Recipe
+
+<h1>@Model.Title</h1>
+
+<img src="/images/@Model.ImageName"
+     width="400"
+     alt="@Model.Title" />
+
+<h3>Beskrivning</h3>
+<p>@Model.Description</p>
+
+<h3>Ingredienser</h3>
+<pre>@Model.Ingredients</pre>
+
+<h3>Gör så här</h3>
+<pre>@Model.Instructions</pre>
+
+<p>
+    <a href="/Recipe">← Tillbaka till recepten</a>
+</p>

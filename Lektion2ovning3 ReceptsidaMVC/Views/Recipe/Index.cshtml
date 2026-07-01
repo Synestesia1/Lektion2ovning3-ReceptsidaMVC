@@ -1,0 +1,26 @@
+﻿@model List<Lektion2ovning3_ReceptsidaMVC.Models.Recipe>
+
+<h1>Välkommen till min receptsida</h1>
+
+@foreach (var recipe in Model) // Går igenom alla recept i listan
+{
+    <div class="recipe-card">
+        <!-- Skapar en ruta för varje recept -->
+
+        <h2>@recipe.Title</h2> <!-- Receptets namn -->
+
+        <p>@recipe.Description</p> 
+
+        <img src="/images/@recipe.ImageName"
+             width="300"
+             alt="@recipe.Title" /> 
+
+        <br /><br />
+
+        <a class="recipe-button"
+           href="/Recipe/Details/@recipe.Id">
+            Visa recept
+        </a> <!-- Går till receptets egen sida -->
+
+    </div>
+}

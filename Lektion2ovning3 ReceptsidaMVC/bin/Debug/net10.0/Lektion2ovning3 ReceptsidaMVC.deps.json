@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Lektion2ovning3 ReceptsidaMVC/1.0.0": {
+        "runtime": {
+          "Lektion2ovning3 ReceptsidaMVC.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Lektion2ovning3 ReceptsidaMVC/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
